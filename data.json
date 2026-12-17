@@ -1,0 +1,215 @@
+{
+  "pendingOrders": 248,
+  "onOrderBase": 450,
+  "warehouseParts": [
+    {
+      "partNumber": "PN-1001",
+      "name": "Fuel Injector",
+      "warehouse": "Mumbai (IN)",
+      "qty": 2500,
+      "reorderLevel": 300,
+      "targetQty": 2500
+    },
+    {
+      "partNumber": "PN-1002",
+      "name": "Turbocharger (VGT)",
+      "warehouse": "Mumbai (IN)",
+      "qty": 1200,
+      "reorderLevel": 200,
+      "targetQty": 1250
+    },
+    {
+      "partNumber": "PN-1003",
+      "name": "High-Pressure Pump",
+      "warehouse": "Mumbai (IN)",
+      "qty": 80,
+      "reorderLevel": 150,
+      "targetQty": 300
+    },
+    {
+      "partNumber": "PN-1004",
+      "name": "Engine Control Module",
+      "warehouse": "Mumbai (IN)",
+      "qty": 850,
+      "reorderLevel": 150,
+      "targetQty": 850
+    },
+    {
+      "partNumber": "PN-1005",
+      "name": "Oil Pump",
+      "warehouse": "Mumbai (IN)",
+      "qty": 620,
+      "reorderLevel": 120,
+      "targetQty": 650
+    },
+    {
+      "partNumber": "PN-1006",
+      "name": "Coolant Thermostat",
+      "warehouse": "Mumbai (IN)",
+      "qty": 410,
+      "reorderLevel": 100,
+      "targetQty": 420
+    },
+    {
+      "partNumber": "PN-1001",
+      "name": "Fuel Injector",
+      "warehouse": "Delhi (IN)",
+      "qty": 1850,
+      "reorderLevel": 300,
+      "targetQty": 1900
+    },
+    {
+      "partNumber": "PN-1002",
+      "name": "Turbocharger (VGT)",
+      "warehouse": "Delhi (IN)",
+      "qty": 920,
+      "reorderLevel": 200,
+      "targetQty": 950
+    },
+    {
+      "partNumber": "PN-1003",
+      "name": "High-Pressure Pump",
+      "warehouse": "Delhi (IN)",
+      "qty": 110,
+      "reorderLevel": 150,
+      "targetQty": 250
+    },
+    {
+      "partNumber": "PN-1004",
+      "name": "Engine Control Module",
+      "warehouse": "Pune (IN)",
+      "qty": 740,
+      "reorderLevel": 150,
+      "targetQty": 750
+    },
+    {
+      "partNumber": "PN-1005",
+      "name": "Oil Pump",
+      "warehouse": "Pune (IN)",
+      "qty": 530,
+      "reorderLevel": 120,
+      "targetQty": 550
+    }
+  ],
+  "criticalParts": [
+    {
+      "code": "FI",
+      "linkedPN": "PN-1001",
+      "name": "Fuel Injector",
+      "partNumber": "5318765",
+      "availability": 98,
+      "status": "Healthy"
+    },
+    {
+      "code": "TC",
+      "linkedPN": "PN-1002",
+      "name": "Turbocharger (VGT)",
+      "partNumber": "5357016",
+      "availability": 95,
+      "status": "Healthy"
+    },
+    {
+      "code": "HP",
+      "linkedPN": "PN-1003",
+      "name": "High-Pressure Fuel Pump",
+      "partNumber": "5296673",
+      "availability": 35,
+      "status": "Low Stock"
+    },
+    {
+      "code": "EC",
+      "linkedPN": "PN-1004",
+      "name": "Engine Control Module (ECM)",
+      "partNumber": "5613752",
+      "availability": 99,
+      "status": "Healthy"
+    },
+    {
+      "code": "OP",
+      "linkedPN": "PN-1005",
+      "name": "Oil Pump",
+      "partNumber": "5298926",
+      "availability": 96,
+      "status": "Healthy"
+    },
+    {
+      "code": "WP",
+      "linkedPN": "PN-1006",
+      "name": "Coolant Thermostat",
+      "partNumber": "5402190",
+      "availability": 98,
+      "status": "Healthy"
+    }
+  ],
+  "nonCriticalParts": [
+    {
+      "code": "EC",
+      "name": "Engine Cover",
+      "partNumber": "4975287",
+      "availability": 98,
+      "status": "Healthy"
+    },
+    {
+      "code": "OC",
+      "name": "Oil Filler Cap",
+      "partNumber": "5264451",
+      "availability": 97,
+      "status": "Healthy"
+    },
+    {
+      "code": "DS",
+      "name": "Dipstick",
+      "partNumber": "5293690",
+      "availability": 95,
+      "status": "Healthy"
+    },
+    {
+      "code": "DC",
+      "name": "Decorative Cover",
+      "partNumber": "5312267",
+      "availability": 96,
+      "status": "Healthy"
+    },
+    {
+      "code": "MB",
+      "name": "Mounting Bracket",
+      "partNumber": "5528921",
+      "availability": 93,
+      "status": "Healthy"
+    },
+    {
+      "code": "GS",
+      "name": "Gasket Seal Kit",
+      "partNumber": "5601144",
+      "availability": 94,
+      "status": "Healthy"
+    }
+  ],
+  "alerts": [
+    {
+      "id": 1,
+      "type": "warn",
+      "title": "Low-Stock Alert",
+      "message": "High-Pressure Pump (PN-1003) below reorder threshold",
+      "time": "2 hrs ago",
+      "unread": true
+    },
+    {
+      "id": 2,
+      "type": "info",
+      "title": "Part Restocked",
+      "message": "Turbocharger (VGT) available in Mumbai (IN)",
+      "time": "4 hrs ago",
+      "unread": true
+    },
+    {
+      "id": 3,
+      "type": "info",
+      "title": "Order Scheduled",
+      "message": "248 pending orders queued for fulfillment",
+      "time": "Yesterday",
+      "unread": true
+    }
+  ]
+
+}

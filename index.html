@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InsightPro — Spare Parts Management</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- Unified InsightPro Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-brand-top">
+          <div class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+              <polygon points="18,2 33,10 33,26 18,34 3,26 3,10" fill="#2563eb" stroke="#60a5fa" stroke-width="1.5" />
+
+              <polygon points="18,2 33,10 18,18 3,10" fill="#3b82f6" />
+
+              <polygon points="18,18 33,10 33,26 18,34" fill="#1d4ed8" />
+
+            </svg>
+
+          </div>
+
+          <button type="button" class="sidebar-toggle-btn" id="sidebar-toggle-btn"
+
+            title="Toggle Sidebar (Expand / Collapse)" aria-label="Toggle Navigation Sidebar">
+
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+
+            </svg>
+
+          </button>
+
+        </div>
+
+        <div class="brand-text">
+
+          <div class="brand-name">InsightPro</div>
+
+          <div class="brand-subtitle">Service Lifecycle Management</div>
+
+        </div>
+
+      </div>
+
+
+
+      <nav class="sidebar-nav" aria-label="Main Navigation">
+
+        <a href="../index.html" class="nav-item">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+
+              <polyline points="9 22 9 12 15 12 15 22" />
+
+            </svg></span>
+
+          <span class="nav-label">Home</span>
+
+        </a>
+
+
+
+        <div class="nav-group">
+
+          <button type="button" class="nav-item nav-group-toggle">
+
+            <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <rect x="3" y="3" width="7" height="7" />
+
+                <rect x="14" y="3" width="7" height="7" />
+
+                <rect x="14" y="14" width="7" height="7" />
+
+                <rect x="3" y="14" width="7" height="7" />
+
+              </svg></span>
+
+            <span class="nav-label">Asset Management</span>
+
+            <span class="nav-chevron">▾</span>
+
+          </button>
+
+          <div class="nav-submenu">
+
+            <a href="../product-registration/index.html" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Product Registration</span></a>
+
+            <a href="../product-registration/index.html?modal=assets" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Asset Search</span></a>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="nav-item disabled" title="Module coming soon" aria-disabled="true">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+
+              <circle cx="9" cy="7" r="4" />
+
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+
+            </svg></span>
+
+          <span class="nav-label">Customer &amp; Dealer</span>
+
+        </div>
+
+
+
+        <div class="nav-group">
+
+          <button type="button" class="nav-item nav-group-toggle">
+
+            <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+
+              </svg></span>
+
+            <span class="nav-label">Service Requests</span>
+
+            <span class="nav-chevron">▾</span>
+
+          </button>
+
+          <div class="nav-submenu">
+
+            <a href="../index.html" class="nav-subitem"><span class="nav-subdot"></span><span>Dashboard</span></a>
+
+            <a href="../create-request/index.html" class="nav-subitem"><span class="nav-subdot"></span><span>Create
+
+                Request</span></a>
+
+            <a href="../documents/index.html" class="nav-subitem"><span class="nav-subdot"></span><span>Documents &amp;
+
+                Evidence</span></a>
+
+            <a href="../assignment/index.html" class="nav-subitem"><span class="nav-subdot"></span><span>Assignment
+
+                &amp; Scheduling</span></a>
+
+            <a href="../tracking/index.html" class="nav-subitem"><span class="nav-subdot"></span><span>Tracking &amp;
+
+                Status</span></a>
+
+            <a href="../closure/index.html" class="nav-subitem"><span class="nav-subdot"></span><span>Resolution &amp;
+
+                Closure</span></a>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="nav-group">
+
+          <button type="button" class="nav-item nav-group-toggle">
+
+            <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+
+                <rect x="9" y="3" width="6" height="4" rx="1" />
+
+                <path d="M9 12h6M9 16h4" />
+
+              </svg></span>
+
+            <span class="nav-label">Service Orders</span>
+
+            <span class="nav-chevron">&#9662;</span>
+
+          </button>
+
+          <div class="nav-submenu">
+
+            <a href="../service-orders/index.html?section=dashboardSection" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Dashboard</span></a>
+
+            <a href="../service-orders/index.html?section=ordersSection" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Service Orders</span></a>
+
+            <a href="../service-orders/index.html?section=workflowSection" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Order Workflow</span></a>
+
+            <a href="../service-orders/index.html?section=schedulingSection" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Planning &amp; Scheduling</span></a>
+
+            <a href="../service-orders/index.html?section=historySection" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Service History</span></a>
+
+            <a href="../service-orders/index.html?section=integrationsSection" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Module Interfaces</span></a>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="nav-item disabled" title="Module coming soon" aria-disabled="true">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <path
+
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+
+            </svg></span>
+
+          <span class="nav-label">Maintenance</span>
+
+        </div>
+
+
+
+        <div class="nav-item disabled" title="Module coming soon" aria-disabled="true">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+
+              <polyline points="9 12 11 14 15 10" />
+
+            </svg></span>
+
+          <span class="nav-label">Warranty &amp; Claims</span>
+
+        </div>
+
+
+
+        <div class="nav-group open">
+
+          <button type="button" class="nav-item nav-group-toggle active-parent" id="sparePartsToggle">
+
+            <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <line x1="16.5" y1="9.4" x2="7.5" y2="4.21" />
+
+                <path
+
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+
+                <line x1="12" y1="22.08" x2="12" y2="12" />
+
+              </svg></span>
+
+            <span class="nav-label">Spare Parts</span>
+
+            <span class="nav-chevron">▾</span>
+
+          </button>
+
+          <div class="nav-submenu" id="sparePartsSubmenu">
+
+            <button type="button" class="nav-subitem active" data-view="dashboard"><span
+
+                class="nav-subdot"></span><span>Dashboard</span></button>
+
+            <button type="button" class="nav-subitem" data-view="critical"><span
+
+                class="nav-subdot"></span><span>Critical Parts</span></button>
+
+            <button type="button" class="nav-subitem" data-view="non-critical"><span
+
+                class="nav-subdot"></span><span>Non-Critical Parts</span></button>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="nav-group">
+
+          <button type="button" class="nav-item nav-group-toggle">
+
+            <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <rect x="1" y="3" width="15" height="13" />
+
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+
+                <circle cx="5.5" cy="18.5" r="2.5" />
+
+                <circle cx="18.5" cy="18.5" r="2.5" />
+
+              </svg></span>
+
+            <span class="nav-label">Field Service</span>
+
+            <span class="nav-chevron">&#9662;</span>
+
+          </button>
+
+          <div class="nav-submenu">
+
+            <a href="../field-service/index.html?page=dashboard" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Dashboard</span></a>
+
+            <a href="../field-service/index.html?page=workorders" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Work Orders</span></a>
+
+            <a href="../field-service/index.html?page=technicians" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Technicians</span></a>
+
+            <a href="../field-service/index.html?page=scheduling" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Scheduling &amp; Dispatch</span></a>
+
+            <a href="../field-service/index.html?page=inventory" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Parts &amp; Tools</span></a>
+
+            <a href="../field-service/index.html?page=territory" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Service Territory</span></a>
+
+            <a href="../field-service/index.html?page=completion" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Service Completion</span></a>
+
+            <a href="../field-service/index.html?page=reports" class="nav-subitem"><span
+
+                class="nav-subdot"></span><span>Reports &amp; Analytics</span></a>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="nav-item disabled" title="Module coming soon" aria-disabled="true">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+
+            </svg></span>
+
+          <span class="nav-label">Knowledge Management</span>
+
+        </div>
+
+
+
+        <div class="nav-item disabled" title="Module coming soon" aria-disabled="true">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <line x1="18" y1="20" x2="18" y2="10" />
+
+              <line x1="12" y1="20" x2="12" y2="4" />
+
+              <line x1="6" y1="20" x2="6" y2="14" />
+
+            </svg></span>
+
+          <span class="nav-label">Analytics &amp; Reporting</span>
+
+        </div>
+
+      </nav>
+
+
+
+      <div class="sidebar-bottom">
+
+        <button class="nav-item" id="resetDemoBtn" type="button" title="Reset JSON storage to defaults">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <circle cx="12" cy="12" r="3" />
+
+              <path
+
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+
+            </svg></span>
+
+          <span class="nav-label">Settings</span>
+
+        </button>
+
+        <button class="nav-item" id="helpBtn" type="button">
+
+          <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <circle cx="12" cy="12" r="10" />
+
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+
+            </svg></span>
+
+          <span class="nav-label">Help</span>
+
+        </button>
+
+      </div>
+
+    </aside>
+
+
+
+    <!-- Main Workspace -->
+
+    <div class="main-wrapper">
+
+      <header class="topbar">
+
+        <div class="topbar-left">
+
+          <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu">
+
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <line x1="3" y1="6" x2="21" y2="6" />
+
+              <line x1="3" y1="12" x2="21" y2="12" />
+
+              <line x1="3" y1="18" x2="21" y2="18" />
+
+            </svg>
+
+          </button>
+
+          <div class="search-box">
+
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <circle cx="11" cy="11" r="8" />
+
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+
+            </svg>
+
+            <input type="text" id="globalSearch" placeholder="Search by ESN, Part Number, or Location..."
+
+              autocomplete="off" />
+
+            <button type="button" class="search-clear" id="clearSearchBtn" hidden
+
+              aria-label="Clear search">&times;</button>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="topbar-right">
+
+          <button type="button" class="btn btn-outline" id="exportJsonBtn" style="padding:6px 12px;font-size:12px;">⬇
+
+            Export JSON</button>
+
+          <div class="notif-wrapper">
+
+            <button class="icon-btn" id="notifBtn" type="button" aria-label="Notifications">
+
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+
+              </svg>
+
+              <span class="notif-badge" id="notifBadge">3</span>
+
+            </button>
+
+            <div class="dropdown-panel" id="notifPanel" hidden>
+
+              <div class="dropdown-header">
+
+                <strong>Recent Notifications</strong>
+
+                <button type="button" class="link-btn" id="markReadBtn">Mark all read</button>
+
+              </div>
+
+              <div class="dropdown-list" id="notifList"></div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="user-pill">
+
+            <span class="avatar">JD</span>
+
+            <span class="user-name">John Doe</span>
+
+          </div>
+
+        </div>
+
+      </header>
+
+
+
+      <main class="content">
+
+        <div class="breadcrumb-bar">
+
+          <div class="breadcrumb">
+
+            <svg class="crumb-home" viewBox="0 0 24 24" fill="currentColor">
+
+              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+
+            </svg>
+
+            <a href="../index.html" style="text-decoration:none;color:inherit;">Home</a>
+
+            <span class="crumb-sep">&rsaquo;</span>
+
+            <span>Spare Parts Management</span>
+
+            <span class="crumb-sep">&rsaquo;</span>
+
+            <strong id="breadcrumbCurrent">Dashboard</strong>
+
+          </div>
+
+          <div class="view-tabs" role="tablist" aria-label="Spare Parts Views">
+
+            <button class="view-tab is-active" data-view="dashboard" role="tab" aria-selected="true">Dashboard</button>
+
+            <button class="view-tab" data-view="critical" role="tab" aria-selected="false">Critical Parts</button>
+
+            <button class="view-tab" data-view="non-critical" role="tab" aria-selected="false">Non-Critical
+
+              Parts</button>
+
+          </div>
+
+        </div>
+
+
+
+        <section class="card engine-hero">
+
+          <div class="engine-hero-left">
+
+            <div class="engine-thumb">
+
+              <img src="C:\Users\admin\Downloads\WhatsApp Image 2026-12-01 at 4.23.28 PM.jpeg" alt="X15 Engine" class="engine-image" />
+
+            </div>
+
+            <div class="engine-details">
+
+              <div class="engine-title-row">
+
+                <h1>Engine: X15</h1>
+
+                <span class="status-pill status-service"><span class="dot"></span> Engine Status: <strong>In
+
+                    Service</strong></span>
+
+              </div>
+
+              <p class="engine-esn">Serial Number (ESN) : <strong>78945612</strong></p>
+
+              <div class="engine-meta">
+
+                <span>Owner ID : <strong>OWN-10234</strong></span>
+
+                <span class="meta-sep">|</span>
+
+                <span>Purchase Date : <strong>15-Mar-2023</strong></span>
+
+                <span class="meta-sep">|</span>
+
+                <span>Warehouse : <strong id="heroWarehouse">Mumbai (IN)</strong></span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="engine-hero-actions">
+
+            <button class="btn btn-outline" id="refreshBtn" type="button">↻ Refresh</button>
+
+            <button class="btn btn-primary" id="newOrderBtn" type="button">🛒 New Parts Order</button>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- VIEW 1: DASHBOARD -->
+
+        <div id="view-dashboard" class="view-section">
+
+          <section class="kpi-grid-4">
+
+            <article class="card kpi-card">
+
+              <div class="kpi-icon kpi-blue">📦</div>
+
+              <div class="kpi-body">
+
+                <div class="kpi-value-row">
+
+                  <span class="kpi-value" id="kpiTotalInventory">9,810</span>
+
+                  <span class="kpi-trend trend-up" id="kpiTotalSkus">11 entries</span>
+
+                </div>
+
+                <div class="kpi-label">Total Inventory</div>
+
+                <div class="kpi-sub" id="kpiWarehouseBreakdown">Mumbai: 5,660 • Delhi: 2,880 • Pune: 1,270</div>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card kpi-card">
+
+              <div class="kpi-icon kpi-green">✓</div>
+
+              <div class="kpi-body">
+
+                <div class="kpi-value-row">
+
+                  <span class="kpi-value" id="kpiAvailability">94.6%</span>
+
+                  <span class="kpi-trend trend-up">Live</span>
+
+                </div>
+
+                <div class="kpi-label">Parts Availability</div>
+
+                <div class="kpi-sub" id="kpiAvailFormula">Available vs Target stock</div>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card kpi-card">
+
+              <div class="kpi-icon kpi-orange">🛒</div>
+
+              <div class="kpi-body">
+
+                <div class="kpi-value-row">
+
+                  <span class="kpi-value" id="kpiPendingOrders">248</span>
+
+                  <span class="kpi-trend trend-down">&darr; 12%</span>
+
+                </div>
+
+                <div class="kpi-label">Pending Orders</div>
+
+                <div class="kpi-sub">To be Fulfilled</div>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card kpi-card">
+
+              <div class="kpi-icon kpi-red">⚠</div>
+
+              <div class="kpi-body">
+
+                <div class="kpi-value-row">
+
+                  <span class="kpi-value" id="kpiStockAlerts">2</span>
+
+                </div>
+
+                <div class="kpi-label">Stock Alerts</div>
+
+                <div class="kpi-sub">Parts below reorder level</div>
+
+              </div>
+
+            </article>
+
+          </section>
+
+
+
+          <section class="dashboard-grid">
+
+            <article class="card panel">
+
+              <div class="panel-header">
+
+                <div class="panel-title">
+
+                  <div>
+
+                    <h2>Warehouse Parts Availability</h2>
+
+                    <p class="panel-subtitle" id="warehouseTotalSummary">Total in Mumbai (IN): 5,660 units across 6
+
+                      parts</p>
+
+                  </div>
+
+                </div>
+
+                <select id="warehouseFilter" class="select-compact" aria-label="Filter by Warehouse">
+
+                  <option value="Mumbai (IN)">Mumbai (IN)</option>
+
+                  <option value="Delhi (IN)">Delhi (IN)</option>
+
+                  <option value="Pune (IN)">Pune (IN)</option>
+
+                  <option value="ALL">All Warehouses</option>
+
+                </select>
+
+              </div>
+
+
+
+              <div class="mini-stats">
+
+                <div class="mini-stat mini-blue">
+
+                  <span class="mini-icon">📦</span>
+
+                  <div><strong id="miniInStock">5,660</strong><span>Warehouse Total</span></div>
+
+                </div>
+
+                <div class="mini-stat mini-green">
+
+                  <span class="mini-icon">⏱</span>
+
+                  <div><strong id="miniOnOrder">450</strong><span>On Order</span></div>
+
+                </div>
+
+                <div class="mini-stat mini-red">
+
+                  <span class="mini-icon">!</span>
+
+                  <div><strong id="miniLowStock">1 (80)</strong><span>Low Stock (Units)</span></div>
+
+                </div>
+
+              </div>
+
+
+
+              <div class="table-wrap">
+
+                <table class="data-table">
+
+                  <thead>
+
+                    <tr>
+
+                      <th>Part Number</th>
+
+                      <th>Part Description</th>
+
+                      <th>Warehouse</th>
+
+                      <th>Available Qty</th>
+
+                      <th>Status</th>
+
+                    </tr>
+
+                  </thead>
+
+                  <tbody id="warehouseTableBody"></tbody>
+
+                </table>
+
+              </div>
+
+
+
+              <div class="panel-footer">
+
+                <button type="button" class="pill-link-btn" id="viewAllPartsBtn">View All Parts &rarr;</button>
+
+                <span class="storage-hint">Backed by data.json + localStorage</span>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card panel">
+
+              <div class="panel-header">
+
+                <div class="panel-title">
+
+                  <h2>Update Warehouse Stock</h2>
+
+                </div>
+
+                <div class="segmented" role="group" aria-label="Stock Update Mode">
+
+                  <button type="button" class="seg-btn is-active" data-mode="add">Add Entry</button>
+
+                  <button type="button" class="seg-btn" data-mode="exit">Record Exit</button>
+
+                  <button type="button" class="seg-btn" data-mode="dispatch">Dispatch</button>
+
+                </div>
+
+              </div>
+
+
+
+              <form id="stockForm" class="stock-form">
+
+                <div class="form-grid">
+
+                  <div class="form-field">
+
+                    <label for="stockPartSelect">Part Number <span class="req">*</span></label>
+
+                    <select id="stockPartSelect" required></select>
+
+                  </div>
+
+                  <div class="form-field">
+
+                    <label for="stockQtyInput">Quantity <span class="req">*</span></label>
+
+                    <input type="number" id="stockQtyInput" min="1" placeholder="Enter Quantity" required />
+
+                  </div>
+
+                  <div class="form-field">
+
+                    <label for="stockWarehouseSelect">Warehouse Location <span class="req">*</span></label>
+
+                    <select id="stockWarehouseSelect" required>
+
+                      <option value="Mumbai (IN)">Mumbai (IN)</option>
+
+                      <option value="Delhi (IN)">Delhi (IN)</option>
+
+                      <option value="Pune (IN)">Pune (IN)</option>
+
+                    </select>
+
+                  </div>
+
+                  <div class="form-field">
+
+                    <label for="stockReasonSelect">Reason <span class="req">*</span></label>
+
+                    <select id="stockReasonSelect" required>
+
+                      <option value="Restock / Purchase">Restock / Purchase</option>
+
+                      <option value="Customer Dispatch">Customer Dispatch</option>
+
+                      <option value="Field Service Dispatch">Field Service Dispatch</option>
+
+                      <option value="Warranty Replacement">Warranty Replacement</option>
+
+                      <option value="Inventory Audit">Inventory Audit</option>
+
+                    </select>
+
+                  </div>
+
+                </div>
+
+
+
+                <div class="form-field">
+
+                  <label for="stockRemarksInput">Remarks (Optional)</label>
+
+                  <textarea id="stockRemarksInput" rows="3" placeholder="Add remarks..."></textarea>
+
+                </div>
+
+
+
+                <div class="form-bottom">
+
+                  <div class="current-stock-pill">
+
+                    <span class="info-dot">i</span>
+
+                    <span>Current Stock: <strong id="currentStockPreview">2,500 units</strong></span>
+
+                  </div>
+
+                  <button type="submit" class="btn btn-primary" id="stockSubmitBtn">
+
+                    ✓ <span id="stockSubmitLabel">Add Stock</span>
+
+                  </button>
+
+                </div>
+
+              </form>
+
+            </article>
+
+          </section>
+
+        </div>
+
+
+
+        <!-- VIEW 2: CRITICAL PARTS -->
+
+        <div id="view-critical" class="view-section" hidden>
+
+          <section class="kpi-grid-2">
+
+            <article class="card kpi-wide kpi-tint-green">
+
+              <div class="kpi-wide-top">
+
+                <div class="kpi-icon kpi-red-shield">🛡</div>
+
+                <div>
+
+                  <div class="kpi-label-strong">Critical Parts Availability</div>
+
+                  <div class="kpi-big" id="critAvailPct">97.8%</div>
+
+                  <div class="kpi-sub">Live Aggregate Score</div>
+
+                </div>
+
+              </div>
+
+              <div class="progress-track">
+
+                <div class="progress-fill fill-green" id="critAvailBar" style="width:97.8%"></div>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card kpi-wide kpi-tint-red">
+
+              <div class="kpi-wide-top">
+
+                <div class="kpi-icon kpi-red-circle">⏱</div>
+
+                <div>
+
+                  <div class="kpi-label-strong">Critical Parts at Risk</div>
+
+                  <div class="kpi-big" id="critRiskCount">1</div>
+
+                  <div class="kpi-sub">Below Reorder Level</div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </section>
+
+
+
+          <article class="card panel">
+
+            <div class="panel-header">
+
+              <h2>Critical Parts Overview</h2>
+
+              <button type="button" class="link-btn" data-toggle-all="critical">View All &rarr;</button>
+
+            </div>
+
+            <div class="table-wrap">
+
+              <table class="data-table">
+
+                <thead>
+
+                  <tr>
+
+                    <th>Part Name</th>
+
+                    <th>Part Number</th>
+
+                    <th>Availability</th>
+
+                    <th>Status</th>
+
+                  </tr>
+
+                </thead>
+
+                <tbody id="criticalTableBody"></tbody>
+
+              </table>
+
+            </div>
+
+          </article>
+
+
+
+          <section class="bottom-grid-2">
+
+            <article class="card panel">
+
+              <div class="panel-header">
+
+                <h2>Parts by Category</h2>
+
+              </div>
+
+              <div class="donut-layout">
+
+                <div class="donut-ring">
+
+                  <div class="donut-center"><strong id="critDonutPct">97.8%</strong><span>Overall<br>Availability</span>
+
+                  </div>
+
+                </div>
+
+                <ul class="category-legend" id="critLegend"></ul>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card panel">
+
+              <div class="panel-header">
+
+                <h2>Recent Alerts</h2>
+
+                <button type="button" class="link-btn" id="openNotifFromAlerts">View All &rarr;</button>
+
+              </div>
+
+              <div class="alerts-list" id="criticalAlertsList"></div>
+
+            </article>
+
+          </section>
+
+        </div>
+
+
+
+        <!-- VIEW 3: NON-CRITICAL PARTS -->
+
+        <div id="view-non-critical" class="view-section" hidden>
+
+          <section class="kpi-grid-2">
+
+            <article class="card kpi-wide kpi-tint-blue">
+
+              <div class="kpi-wide-top">
+
+                <div class="kpi-icon kpi-blue-circle">✓</div>
+
+                <div>
+
+                  <div class="kpi-label-strong">Non-Critical Parts Availability</div>
+
+                  <div class="kpi-big" id="nonCritAvailPct">95.5%</div>
+
+                  <div class="kpi-sub">All Warehouses Combined</div>
+
+                </div>
+
+              </div>
+
+              <div class="progress-track">
+
+                <div class="progress-fill fill-blue" id="nonCritAvailBar" style="width:95.5%"></div>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card kpi-wide kpi-tint-blue">
+
+              <div class="kpi-wide-top">
+
+                <div class="kpi-icon kpi-blue-circle">ℹ</div>
+
+                <div>
+
+                  <div class="kpi-label-strong">Parts at Attention</div>
+
+                  <div class="kpi-big" id="nonCritAttentionCount">0</div>
+
+                  <div class="kpi-sub">Review Recommended</div>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </section>
+
+
+
+          <article class="card panel">
+
+            <div class="panel-header">
+
+              <h2>Non-Critical Parts Overview</h2>
+
+              <button type="button" class="link-btn" data-toggle-all="non-critical">View All &rarr;</button>
+
+            </div>
+
+            <div class="table-wrap">
+
+              <table class="data-table">
+
+                <thead>
+
+                  <tr>
+
+                    <th>Part Name</th>
+
+                    <th>Part Number</th>
+
+                    <th>Availability</th>
+
+                    <th>Status</th>
+
+                  </tr>
+
+                </thead>
+
+                <tbody id="nonCriticalTableBody"></tbody>
+
+              </table>
+
+            </div>
+
+          </article>
+
+
+
+          <section class="bottom-grid-2">
+
+            <article class="card panel">
+
+              <div class="panel-header">
+
+                <h2>Parts by Category</h2>
+
+              </div>
+
+              <div class="donut-layout">
+
+                <div class="donut-ring">
+
+                  <div class="donut-center"><strong
+
+                      id="nonCritDonutPct">95.5%</strong><span>Overall<br>Availability</span></div>
+
+                </div>
+
+                <ul class="category-legend" id="nonCritLegend"></ul>
+
+              </div>
+
+            </article>
+
+
+
+            <article class="card panel">
+
+              <div class="panel-header">
+
+                <h2>Insights</h2>
+
+              </div>
+
+              <ul class="insights-list">
+
+                <li><span class="check-badge">&#10003;</span> Non-critical parts are healthy across all warehouses.</li>
+
+                <li><span class="check-badge">&#10003;</span> No immediate action required.</li>
+
+                <li><span class="check-badge">&#10003;</span> Next review in 7 days.</li>
+
+              </ul>
+
+            </article>
+
+          </section>
+
+        </div>
+
+      </main>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- New Parts Order Modal -->
+
+  <div class="modal-backdrop" id="orderModal" hidden>
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+
+      <div class="modal-header">
+
+        <h3 id="orderModalTitle">New Parts Order</h3>
+
+        <button type="button" class="close-btn" id="closeOrderModal" aria-label="Close">&times;</button>
+
+      </div>
+
+      <form id="orderForm" class="stock-form">
+
+        <div class="form-field">
+
+          <label for="orderPartSelect">Part <span class="req">*</span></label>
+
+          <select id="orderPartSelect" required></select>
+
+        </div>
+
+        <div class="form-grid">
+
+          <div class="form-field">
+
+            <label for="orderWarehouseSelect">Warehouse <span class="req">*</span></label>
+
+            <select id="orderWarehouseSelect" required>
+
+              <option value="Mumbai (IN)">Mumbai (IN)</option>
+
+              <option value="Delhi (IN)">Delhi (IN)</option>
+
+              <option value="Pune (IN)">Pune (IN)</option>
+
+            </select>
+
+          </div>
+
+          <div class="form-field">
+
+            <label for="orderQtyInput">Order Qty <span class="req">*</span></label>
+
+            <input type="number" id="orderQtyInput" min="1" value="50" required />
+
+          </div>
+
+        </div>
+
+        <div class="modal-actions">
+
+          <button type="button" class="btn btn-outline" id="cancelOrderBtn">Cancel</button>
+
+          <button type="submit" class="btn btn-primary">Place Order</button>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+
+
+  <script src="app.js"></script>
+
+</body>
+
+
+
+</html>
